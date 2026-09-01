@@ -366,5 +366,3 @@ B.Tech, Computer Science Engineering
 Centurion University of Technology and Management
 Bhubaneswar, Odisha, India
 
-
-If you use or modify this project, please provide appropriate attribution.
